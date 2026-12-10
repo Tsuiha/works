@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tsuiha Garage</title>
+  <meta name="description" content="DIY mouse, keyboard, etc">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tsuiha Garage">
+  <meta property="og:title" content="Tsuiha Garage">
+  <meta property="og:description" content="DIY mouse, keyboard, etc">
+  <meta property="og:url" content="https://tsuiha.github.io/works/">
+  <meta property="og:image" content="https://tsuiha.github.io/works/assets/ogp.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@TsuihaJP">
+  <meta name="twitter:title" content="Tsuiha Garage">
+  <meta name="twitter:description" content="DIY mouse, keyboard, etc">
+  <meta name="twitter:image" content="https://tsuiha.github.io/works/assets/ogp.png">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+
+    <a href="#hardware" class="site-title" id="site-logo">Tsuiha Garage</a>
+
+    <nav aria-label="メインナビゲーション">
+      <ul class="nav-list">
+        <li><button type="button" class="nav-btn is-active" data-category="hardware" aria-current="page">Hardware</button></li>
+        <li><button type="button" class="nav-btn" data-category="software">Software</button></li>
+        <li><button type="button" class="nav-btn" data-category="inuse">Inuse</button></li>
+        <li><button type="button" class="nav-btn" data-category="contact">Contact</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-container" id="gallery-view">
+
+    <aside class="sidebar" aria-label="プロダクト一覧">
+      <ul class="product-list" id="product-list">
+
+      </ul>
+    </aside>
+
+    <section class="content-area" aria-label="作品詳細ビューア">
+
+      <div class="viewer-wrapper" id="viewer-wrapper">
+        <button type="button" class="slide-arrow prev" id="prev-btn" aria-label="前のスライド">←</button>
+
+        <img src="" alt="" class="slide-image" id="slide-image" title="クリックで拡大表示">
+
+        <div class="slide-model-stage" id="slide-model-stage" hidden>
+          <div class="model-loading" id="model-loading" hidden>Loading 3D...</div>
+          <button type="button" class="model-reset-btn" id="model-reset-btn" title="カメラ視点を初期位置に戻す">Reset View</button>
+
+          <div class="model-zoom-bar" id="model-zoom-bar" aria-label="3Dモデルの拡大率">
+            <button type="button" class="zoom-step-btn" id="zoom-out-btn" aria-label="縮小">−</button>
+            <input
+              type="range"
+              class="zoom-slider"
+              id="zoom-slider"
+              min="50"
+              max="250"
+              step="5"
+              value="100"
+              aria-label="拡大率スライダー"
+            >
+            <button type="button" class="zoom-step-btn" id="zoom-in-btn" aria-label="拡大">＋</button>
+            <span class="zoom-value" id="zoom-value">100%</span>
+          </div>
+        </div>
+
+        <button type="button" class="slide-arrow next" id="next-btn" aria-label="次のスライド">→</button>
+
+        <div class="slide-subtitle" id="caption-subtitle" aria-live="polite"></div>
+
+        <div class="slide-dots" id="slide-dots" role="tablist" aria-label="スライド選択"></div>
+
+        <div class="slide-status" id="slide-status" aria-live="polite">1 / 1</div>
+      </div>
+
+      <div class="caption-area" aria-live="polite">
+        <div class="caption-body">
+          <p class="caption-text" id="caption-text">ここにスライドごとの説明文が入ります。</p>
+        </div>
+        <div class="caption-links" id="caption-links">
+
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <section class="contact-view" id="contact-view" aria-label="連絡先" hidden>
+    <div class="contact-box">
+      <h2>Contact</h2>
+	  <p class="lang-ja">ご依頼やご相談等下記より受け付けています。</p>
+	  <p class="lang-en">For commissions or inquiries, please reach out below.</p>
+      <ul class="contact-links">
+        <li><strong>X (Twitter):</strong> <a href="https://x.com/TsuihaJP" target="_blank" rel="noopener noreferrer">@TsuihaJP</a></li>
+
+		<li>
+		  <strong>E-mail:</strong>
+		  <button type="button" id="email-btn" style="background:none;border:none;color:inherit;text-decoration:underline;cursor:pointer;padding:0;font:inherit;">
+			Click to show
+		  </button>
+		</li>
+
+		<script>
+		  document.getElementById("email-btn").addEventListener("click", function () {
+			const addr = atob("VHN1aWhhYWFAZ21haWwuY29t");
+			this.replaceWith(document.createTextNode(addr));
+		  });
+		</script>
+
+      </ul>
+    </div>
+  </section>
+
+  <dialog class="lightbox" id="lightbox" aria-label="拡大画像ビューア">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="拡大表示を閉じる">✕</button>
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-image" id="lightbox-image">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
