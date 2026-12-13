@@ -30,12 +30,11 @@ const UI_TEXT = {
 const SITE_DATA = {
 
   hardware: [
-    {
+    { //sqop1
       id: "sqop1",
       name: "SQueeze-OP1",
       slides: [
         {
-
           model: "assets/sqop1/sqop1.glb",
           subtitle: "01 / 3D Shape Preview",
           text: {
@@ -73,14 +72,61 @@ const SITE_DATA = {
           links: [
           ]
         },
+        {
+          image: "assets/sqop1/sqop1_shell_pic.webp",
+          subtitle: "04 / 3D printed parts",
+          text: {
+            ja: `3DプリントカスタムマウスシェルはBody, Left Button, Right Button, Side Buttonの4パーツから構成されています。
+				JLC3DP MJF PA12及びNitro Factory SLS PA12向けに調整された3D filesが用意されています。`,
+            en: `STOP1 is a symmetrical fingertip mouse inspired by the Kinzu shape.
+				Grip Width: 55mm / Button Height: 22mm`
+          },
+          links: [
+            { label: "JLC3DP ↗", url: "https://jlc3dp.com/3d-printing-quote" },
+            { label: "Nitro Factory ↗", url: "https://shop.nitro-factory.com/products/slsprint-service" }
+          ]
+        },
+        {
+          image: "assets/sqop1/sqop1_back_pic.webp",
+          subtitle: "05 / assembled ",
+          text: {
+            ja: ` `,
+            en: ` `
+          },
+          links: [
+            { label: "Build Guide ↗", url: "https://github.com/Tsuiha/squeeze-op1/blob/main/SQOP1_BuildGuide.pdf" },
+          ]
+        },
+        {
+          image: "assets/sqop1/sqop1_front_pic.webp",
+          subtitle: "05 / assembled ",
+          text: {
+            ja: ` `,
+            en: ` `
+          },
+          links: [
+            { label: "Build Guide ↗", url: "https://github.com/Tsuiha/squeeze-op1/blob/main/SQOP1_BuildGuide.pdf" },
+          ]
+        },
+        {
+          image: "assets/sqop1/sqop1_rear_pic.webp",
+          subtitle: "05 / assembled ",
+          text: {
+            ja: ` `,
+            en: ` `
+          },
+          links: [
+            { label: "Build Guide ↗", url: "https://github.com/Tsuiha/squeeze-op1/blob/main/SQOP1_BuildGuide.pdf" },
+          ]
+        },
       ]
-    },
-    {
-      id: "stop1",
+    }, //sqop1
+    { //stop1
+      id: "stop1", // ※この id が URLハッシュ (#hardware/hw-01) に使われます
       name: "STroke-OP1",
       slides: [
         {
-
+          // ★ 3Dプレビュー枠（ホイール送り対応＋下部拡大シークバー）
           model: "assets/stop1/stop1.glb",
           subtitle: "01 / 3D Shape Preview",
           text: {
@@ -90,8 +136,8 @@ const SITE_DATA = {
 				Well-suited for coordinating finger control with arm and wrist movements, making it ideal for tracking.`,
           },
           links: [
-            { label: "BOOTH（3D files／printed） ↗", url: "https://tsuihajp.booth.pm/" },
-            { label: "Cults3D（3D files） ↗", url: "https://cults3d.com/ja/yuza/TsuihaJP/3d-moderu" }
+            { label: "BOOTH（3D files／printed） ↗", url: "https://tsuihajp.booth.pm/items/9373051" },
+            { label: "Cults3D（3D files） ↗", url: "https://cults3d.com/ja/dezain-korekushon/TsuihaJP/stroke-op1" }
           ]
         },
         {
@@ -119,35 +165,54 @@ const SITE_DATA = {
           ]
         },
         {
-          image: createDummyImage("3dプリントされたバラパーツ", "#eceae4"),
-          subtitle: "01 / Front Side",
+          image: "assets/stop1/stop1_shell_pic.webp",
+          subtitle: "04 / 3D printed parts",
           text: {
-            ja: `3DプリントカスタムマウスシェルはBody, Left Button, Right Button, Side Buttonの4パーツからなります。
-				JLC3DP MJF及びNitro Factory SLSでのPA12に適合した3D filesが用意されています。`,
-            en: `STOP1 is a symmetrical fingertip mouse inspired by the Kinzu shape.
-				Grip Width: 55mm / Button Height: 22mm`
+            ja: `3DプリントカスタムマウスシェルはBody, Left Button, Right Button, Side Buttonの4パーツから構成されています。
+				JLC3DP MJF PA12及びNitro Factory SLS PA12向けに調整された3D filesが用意されています。`,
+            en: `The 3D-printed custom mouse shell consists of 4 parts: Body, Left Button, Right Button, and Side Button.
+				3D files optimized for JLC3DP MJF PA12 and Nitro Factory SLS PA12 are included.`
           },
           links: [
-            { label: "Printables ↗", url: "https://www.printables.com/" },
-            { label: "Cults3D ↗", url: "https://cults3d.com/" }
+            { label: "JLC3DP ↗", url: "https://jlc3dp.com/3d-printing-quote" },
+            { label: "Nitro Factory ↗", url: "https://shop.nitro-factory.com/products/slsprint-service" }
           ]
         },
         {
-          image: createDummyImage("ビルド例", "#eceae4"),
-          subtitle: "01 / Front Side",
+          image: "assets/stop1/stop1_back_pic.webp",
+          subtitle: "05 / assembled ",
           text: {
-            ja: `ビルド例挙げて何になるんだよ。グリップテープ推奨だぜ
-				JLC3DP MJF及びNitro Factory SLSでのPA12に適合した3D filesが用意されています。`,
-            en: `STOP1 is a symmetrical fingertip mouse inspired by the Kinzu shape.
-				Grip Width: 55mm / Button Height: 22mm`
+            ja: ` `,
+            en: ` `
           },
           links: [
-            { label: "Printables ↗", url: "https://www.printables.com/" },
-            { label: "Cults3D ↗", url: "https://cults3d.com/" }
+            { label: "Build Guide ↗", url: "https://github.com/Tsuiha/stroke-op1/blob/main/STOP1_BuildGuide.md" },
+          ]
+        },
+        {
+          image: "assets/stop1/stop1_front_pic.webp",
+          subtitle: "05 / assembled ",
+          text: {
+            ja: ` `,
+            en: ` `
+          },
+          links: [
+            { label: "Build Guide ↗", url: "https://github.com/Tsuiha/stroke-op1/blob/main/STOP1_BuildGuide.md" },
+          ]
+        },
+        {
+          image: "assets/stop1/stop1_rear_pic.webp",
+          subtitle: "05 / assembled ",
+          text: {
+            ja: ` `,
+            en: ` `
+          },
+          links: [
+            { label: "Build Guide ↗", url: "https://github.com/Tsuiha/stroke-op1/blob/main/STOP1_BuildGuide.md" },
           ]
         },
       ]
-    },
+    }, //stop1
   ],
 
   software: [
