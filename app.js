@@ -78,8 +78,8 @@ const SITE_DATA = {
           text: {
             ja: `3DプリントカスタムマウスシェルはBody, Left Button, Right Button, Side Buttonの4パーツから構成されています。
 				JLC3DP MJF PA12及びNitro Factory SLS PA12向けに調整された3D filesが用意されています。`,
-            en: `STOP1 is a symmetrical fingertip mouse inspired by the Kinzu shape.
-				Grip Width: 55mm / Button Height: 22mm`
+            en: `The 3D-printed custom mouse shell consists of 4 parts: Body, Left Button, Right Button, and Side Button.
+				3D files optimized for JLC3DP MJF PA12 and Nitro Factory SLS PA12 are included.`
           },
           links: [
             { label: "JLC3DP ↗", url: "https://jlc3dp.com/3d-printing-quote" },
