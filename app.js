@@ -126,7 +126,6 @@ const SITE_DATA = {
       name: "STroke-OP1",
       slides: [
         {
-          // ★ 3Dプレビュー枠（ホイール送り対応＋下部拡大シークバー）
           model: "assets/stop1/stop1.glb",
           subtitle: "01 / 3D Shape Preview",
           text: {
